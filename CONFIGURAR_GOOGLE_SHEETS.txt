@@ -1,0 +1,15 @@
+CONFIGURACIÓN NECESARIA PARA QUE EL FORMULARIO GUARDE EN GOOGLE SHEETS
+
+1. Abre tu Google Sheet y entra a Extensiones > Apps Script.
+2. Pega el archivo: google-sheets/registro-google-sheets.gs
+3. Implementa como “Aplicación web”:
+   - Ejecutar como: tú
+   - Acceso: Cualquier usuario
+4. Copia la URL terminada en /exec.
+5. En Netlify entra a: Site configuration > Environment variables.
+6. Crea la variable:
+   Nombre: SHEETS_WEBAPP_URL
+   Valor: la URL de Apps Script terminada en /exec
+7. Vuelve a desplegar la página.
+
+La página ahora muestra claramente si Google Sheets guardó el registro o si falta configurar la variable.
